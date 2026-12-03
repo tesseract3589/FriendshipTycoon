@@ -38,6 +38,8 @@ window/stretch/mode.mobile="canvas_items"
 [gui]
 
 theme/default_font_multichannel_signed_distance_field=true
+; Use rasterized glyphs on Android to bypass suspected MSDF corner artifacts.
+theme/default_font_multichannel_signed_distance_field.android=false
 
 [physics]
 
